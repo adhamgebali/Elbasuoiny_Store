@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>إتمام الطلب | ألبان البسيوني</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="checkout-page">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="header-top">
+
+            <a href="index.html" class="logo">
+                <img
+                    src="images/logo/logo.png"
+                    alt="ألبان البسيوني">
+            </a>
+
+            <h1>
+                إتمام الطلب
+            </h1>
+
+            <a
+                href="cart.html"
+                class="cart-btn">
+                🛒 السلة
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= CHECKOUT ================= -->
+
+    <main>
+
+        <section class="checkout-section">
+
+            <div class="checkout-container">
+
+
+                <!-- ===== بيانات العميل ===== -->
+
+                <div class="checkout-form">
+
+                    <div class="checkout-heading">
+
+                        <span>
+                            بيانات التوصيل
+                        </span>
+
+                        <h2>
+                            بيانات العميل
+                        </h2>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerName">
+                            الاسم بالكامل
+                        </label>
+
+                        <input
+                            type="text"
+                            id="customerName"
+                            placeholder="اكتب اسمك بالكامل">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerPhone">
+                            رقم الهاتف
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="customerPhone"
+                            placeholder="مثال: 01xxxxxxxxx">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customerAddress">
+                            العنوان بالتفصيل
+                        </label>
+
+                        <textarea
+                            id="customerAddress"
+                            rows="4"
+                            placeholder="اكتب العنوان بالتفصيل"></textarea>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="orderNotes">
+                            ملاحظات الطلب
+                            <span>(اختياري)</span>
+                        </label>
+
+                        <textarea
+                            id="orderNotes"
+                            rows="3"
+                            placeholder="أي ملاحظات تحب تضيفها للطلب"></textarea>
+
+                    </div>
+
+
+                    <!-- ===== طريقة الدفع ===== -->
+
+                    <div class="payment-box">
+
+                        <h3>
+                            طريقة الدفع
+                        </h3>
+
+                        <label class="payment-option">
+
+                            <input
+                                type="radio"
+                                name="payment"
+                                value="cash"
+                                checked>
+
+                            <span>
+                                💵 الدفع عند الاستلام
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <button
+                        class="place-order-btn"
+                        onclick="submitOrder()">
+
+                        📲 تأكيد الطلب وإرساله
+
+                    </button>
+
+                </div>
+
+
+                <!-- ===== ملخص الطلب ===== -->
+
+                <div class="checkout-summary">
+
+                    <div class="checkout-heading">
+
+                        <span>
+                            راجع طلبك
+                        </span>
+
+                        <h2>
+                            ملخص الطلب
+                        </h2>
+
+                    </div>
+
+
+                    <div
+                        id="checkoutItems"
+                        class="checkout-items">
+
+                        <!-- المنتجات تظهر هنا -->
+
+                    </div>
+
+
+                    <div class="checkout-total">
+
+                        <div class="total-row">
+
+                            <span>
+                                عدد المنتجات
+                            </span>
+
+                            <strong id="checkoutItemCount">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="total-row final-total">
+
+                            <span>
+                                الإجمالي
+                            </span>
+
+                            <strong id="checkoutTotal">
+                                0 ج.م
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
